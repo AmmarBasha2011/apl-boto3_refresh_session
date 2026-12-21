@@ -1,0 +1,20 @@
+{
+  "name": "boto3_refresh_session",
+  "package": "boto3-refresh-session",
+  "version": "1.0.0",
+  "title": "مكتبة boto3_refresh_session للغة APL",
+  "description": "مكتبة boto3_refresh_session للغة APL. كلمات عربية للغة APL تلف حزمة boto3_refresh_session.",
+  "entry": "boto3_refresh_session_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "boto3-refresh-session"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "boto3_refresh_session"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-boto3_refresh_session"
+}
